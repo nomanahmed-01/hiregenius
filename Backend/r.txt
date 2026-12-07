@@ -1,0 +1,547 @@
+=== Verbose logging started: 07-12-2026  15:59:25  Build type: SHIP UNICODE 5.00.10011.00  Calling process: C:\Windows\system32\msiexec.exe ===
+MSI (c) (AC:E0) [15:59:25:591]: Font created.  Charset: Req=0, Ret=0, Font: Req=MS Shell Dlg, Ret=MS Shell Dlg
+
+MSI (c) (AC:E0) [15:59:25:591]: Font created.  Charset: Req=0, Ret=0, Font: Req=MS Shell Dlg, Ret=MS Shell Dlg
+
+MSI (c) (AC:4C) [15:59:25:620]: Resetting cached policy values
+MSI (c) (AC:4C) [15:59:25:620]: Machine policy value 'Debug' is 0
+MSI (c) (AC:4C) [15:59:25:620]: ******* RunEngine:
+           ******* Product: C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi
+           ******* Action: 
+           ******* CommandLine: **********
+MSI (c) (AC:4C) [15:59:25:623]: Machine policy value 'DisableUserInstalls' is 0
+MSI (c) (AC:4C) [15:59:25:633]: Note: 1: 1402 2: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer 3: 2 
+MSI (c) (AC:4C) [15:59:25:634]: SOFTWARE RESTRICTION POLICY: Verifying package --> 'C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi' against software restriction policy
+MSI (c) (AC:4C) [15:59:33:651]: SOFTWARE RESTRICTION POLICY: C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi has a digital signature
+MSI (c) (AC:4C) [15:59:33:654]: SOFTWARE RESTRICTION POLICY: C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi is permitted to run at the 'unrestricted' authorization level.
+MSI (c) (AC:4C) [15:59:33:734]: Cloaking enabled.
+MSI (c) (AC:4C) [15:59:33:734]: Attempting to enable all disabled privileges before calling Install on Server
+MSI (c) (AC:4C) [15:59:33:736]: End dialog not enabled
+MSI (c) (AC:4C) [15:59:33:736]: Original package ==> C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi
+MSI (c) (AC:4C) [15:59:33:736]: Package we're running from ==> C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi
+MSI (c) (AC:4C) [15:59:33:739]: APPCOMPAT: Compatibility mode property overrides found.
+MSI (c) (AC:4C) [15:59:33:740]: APPCOMPAT: looking for appcompat database entry with ProductCode '{2AFC01C9-0547-4085-8148-84D137705ACF}'.
+MSI (c) (AC:4C) [15:59:33:741]: APPCOMPAT: no matching ProductCode found in database.
+MSI (c) (AC:4C) [15:59:33:751]: MSCOREE not loaded loading copy from system32
+MSI (c) (AC:4C) [15:59:33:756]: Machine policy value 'TransformsSecure' is 0
+MSI (c) (AC:4C) [15:59:33:756]: User policy value 'TransformsAtSource' is 0
+MSI (c) (AC:4C) [15:59:33:757]: Machine policy value 'DisablePatch' is 0
+MSI (c) (AC:4C) [15:59:33:757]: Machine policy value 'AllowLockdownPatch' is 0
+MSI (c) (AC:4C) [15:59:33:757]: Machine policy value 'DisableLUAPatching' is 0
+MSI (c) (AC:4C) [15:59:33:757]: Machine policy value 'DisableFlyWeightPatching' is 0
+MSI (c) (AC:4C) [15:59:33:758]: APPCOMPAT: looking for appcompat database entry with ProductCode '{2AFC01C9-0547-4085-8148-84D137705ACF}'.
+MSI (c) (AC:4C) [15:59:33:758]: APPCOMPAT: no matching ProductCode found in database.
+MSI (c) (AC:4C) [15:59:33:760]: Transforms are not secure.
+MSI (c) (AC:4C) [15:59:33:760]: PROPERTY CHANGE: Adding MsiLogFileLocation property. Its value is 'C:\Users\NOMANA~1\AppData\Local\Temp\mongodb-install.log'.
+MSI (c) (AC:4C) [15:59:33:760]: Command Line: CURRENTDIRECTORY=C:\Users\Noman Ahmed CLIENTUILEVEL=0 CLIENTPROCESSID=32940 
+MSI (c) (AC:4C) [15:59:33:760]: PROPERTY CHANGE: Adding PackageCode property. Its value is '{B754389C-E722-4D69-83FC-E1C703343B87}'.
+MSI (c) (AC:4C) [15:59:33:760]: Product Code passed to Engine.Initialize:           ''
+MSI (c) (AC:4C) [15:59:33:760]: Product Code from property table before transforms: '{2AFC01C9-0547-4085-8148-84D137705ACF}'
+MSI (c) (AC:4C) [15:59:33:760]: Product Code from property table after transforms:  '{2AFC01C9-0547-4085-8148-84D137705ACF}'
+MSI (c) (AC:4C) [15:59:33:760]: Product not registered: beginning first-time install
+MSI (c) (AC:4C) [15:59:33:760]: PROPERTY CHANGE: Adding ProductState property. Its value is '-1'.
+MSI (c) (AC:4C) [15:59:33:760]: Entering CMsiConfigurationManager::SetLastUsedSource.
+MSI (c) (AC:4C) [15:59:33:760]: User policy value 'SearchOrder' is 'nmu'
+MSI (c) (AC:4C) [15:59:33:760]: Adding new sources is allowed.
+MSI (c) (AC:4C) [15:59:33:760]: PROPERTY CHANGE: Adding PackagecodeChanging property. Its value is '1'.
+MSI (c) (AC:4C) [15:59:33:761]: Package name extracted from package path: 'mongodb-windows-x86_64-9.0.8-signed.msi'
+MSI (c) (AC:4C) [15:59:33:761]: Package to be registered: 'mongodb-windows-x86_64-9.0.8-signed.msi'
+MSI (c) (AC:4C) [15:59:33:761]: Note: 1: 2262 2: AdminProperties 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:761]: Machine policy value 'DisableMsi' is 0
+MSI (c) (AC:4C) [15:59:33:761]: Machine policy value 'AlwaysInstallElevated' is 0
+MSI (c) (AC:4C) [15:59:33:761]: User policy value 'AlwaysInstallElevated' is 0
+MSI (c) (AC:4C) [15:59:33:761]: Product installation will be elevated because user is admin and product is being installed per-machine.
+MSI (c) (AC:4C) [15:59:33:761]: Running product '{2AFC01C9-0547-4085-8148-84D137705ACF}' with elevated privileges: Product is assigned.
+MSI (c) (AC:4C) [15:59:33:761]: PROPERTY CHANGE: Adding CURRENTDIRECTORY property. Its value is 'C:\Users\Noman Ahmed'.
+MSI (c) (AC:4C) [15:59:33:761]: PROPERTY CHANGE: Adding CLIENTUILEVEL property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:761]: PROPERTY CHANGE: Adding CLIENTPROCESSID property. Its value is '32940'.
+MSI (c) (AC:4C) [15:59:33:762]: PROPERTY CHANGE: Adding MsiSystemRebootPending property. Its value is '1'.
+MSI (c) (AC:4C) [15:59:33:762]: TRANSFORMS property is now: 
+MSI (c) (AC:4C) [15:59:33:762]: PROPERTY CHANGE: Adding VersionDatabase property. Its value is '405'.
+MSI (c) (AC:4C) [15:59:33:766]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming
+MSI (c) (AC:4C) [15:59:33:766]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\Favorites
+MSI (c) (AC:4C) [15:59:33:766]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Network Shortcuts
+MSI (c) (AC:4C) [15:59:33:766]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\OneDrive\Documents
+MSI (c) (AC:4C) [15:59:33:767]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Printer Shortcuts
+MSI (c) (AC:4C) [15:59:33:767]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Recent
+MSI (c) (AC:4C) [15:59:33:767]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\SendTo
+MSI (c) (AC:4C) [15:59:33:768]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Templates
+MSI (c) (AC:4C) [15:59:33:768]: SHELL32::SHGetFolderPath returned: C:\ProgramData
+MSI (c) (AC:4C) [15:59:33:768]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Local
+MSI (c) (AC:4C) [15:59:33:768]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\OneDrive\Pictures
+MSI (c) (AC:4C) [15:59:33:769]: SHELL32::SHGetFolderPath returned: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools
+MSI (c) (AC:4C) [15:59:33:769]: SHELL32::SHGetFolderPath returned: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup
+MSI (c) (AC:4C) [15:59:33:769]: SHELL32::SHGetFolderPath returned: C:\ProgramData\Microsoft\Windows\Start Menu\Programs
+MSI (c) (AC:4C) [15:59:33:769]: SHELL32::SHGetFolderPath returned: C:\ProgramData\Microsoft\Windows\Start Menu
+MSI (c) (AC:4C) [15:59:33:769]: SHELL32::SHGetFolderPath returned: C:\Users\Public\Desktop
+MSI (c) (AC:4C) [15:59:33:770]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Administrative Tools
+MSI (c) (AC:4C) [15:59:33:770]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+MSI (c) (AC:4C) [15:59:33:770]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Start Menu\Programs
+MSI (c) (AC:4C) [15:59:33:770]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Start Menu
+MSI (c) (AC:4C) [15:59:33:771]: SHELL32::SHGetFolderPath returned: C:\Users\Noman Ahmed\OneDrive\Desktop
+MSI (c) (AC:4C) [15:59:33:771]: SHELL32::SHGetFolderPath returned: C:\ProgramData\Microsoft\Windows\Templates
+MSI (c) (AC:4C) [15:59:33:773]: SHELL32::SHGetFolderPath returned: C:\Windows\Fonts
+MSI (c) (AC:4C) [15:59:33:777]: Note: 1: 2898 2: MS Sans Serif 3: MS Sans Serif 4: 0 5: 20 
+MSI (c) (AC:4C) [15:59:33:789]: MSI_LUA: Setting AdminUser property to 1 because this is the client or the user has already permitted elevation
+MSI (c) (AC:4C) [15:59:33:789]: MSI_LUA: Setting MsiRunningElevated property to 1 because the install is already running elevated.
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding MsiRunningElevated property. Its value is '1'.
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding Privileged property. Its value is '1'.
+MSI (c) (AC:4C) [15:59:33:789]: Note: 1: 1402 2: HKEY_CURRENT_USER\Software\Microsoft\MS Setup (ACME)\User Info 3: 2 
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding USERNAME property. Its value is 'Noman Ahmed'.
+MSI (c) (AC:4C) [15:59:33:789]: Note: 1: 1402 2: HKEY_CURRENT_USER\Software\Microsoft\MS Setup (ACME)\User Info 3: 2 
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding DATABASE property. Its value is 'C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi'.
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding OriginalDatabase property. Its value is 'C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi'.
+MSI (c) (AC:4C) [15:59:33:789]: Machine policy value 'MsiDisableEmbeddedUI' is 0
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding SourceDir property. Its value is 'C:\Users\Noman Ahmed\Downloads\'.
+MSI (c) (AC:4C) [15:59:33:789]: PROPERTY CHANGE: Adding SOURCEDIR property. Its value is 'C:\Users\Noman Ahmed\Downloads\'.
+MSI (c) (AC:E0) [15:59:33:795]: PROPERTY CHANGE: Adding VersionHandler property. Its value is '5.00'.
+=== Logging started: 07-12-2026  15:59:33 ===
+MSI (c) (AC:4C) [15:59:33:806]: Note: 1: 2205 2:  3: PatchPackage 
+MSI (c) (AC:4C) [15:59:33:806]: Machine policy value 'DisableRollback' is 0
+MSI (c) (AC:4C) [15:59:33:807]: User policy value 'DisableRollback' is 0
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Adding UILevel property. Its value is '5'.
+MSI (c) (AC:4C) [15:59:33:807]: Note: 1: 2203 2: C:\Windows\Installer\inprogressinstallinfo.ipi 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '603'. Its new value: '601'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '603'. Its new value: '601'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:807]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '601'. Its new value: '600'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '601'. Its new value: '600'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '600'. Its new value: '502'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '600'. Its new value: '502'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '502'. Its new value: '501'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '502'. Its new value: '501'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '501'. Its new value: '500'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '501'. Its new value: '500'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '500'. Its new value: '400'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '500'. Its new value: '400'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '0'. Its new value: '14'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '14'. Its new value: '13'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '13'. Its new value: '12'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '12'. Its new value: '11'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '11'. Its new value: '10'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '10'. Its new value: '9'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '9'. Its new value: '8'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '8'. Its new value: '7'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '7'. Its new value: '6'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '6'. Its new value: '5'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '5'. Its new value: '4'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '4'. Its new value: '3'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '3'. Its new value: '2'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '2'. Its new value: '1'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying ServicePackLevel property. Its current value is '1'. Its new value: '0'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT property. Its current value is '400'. Its new value: '603'.
+MSI (c) (AC:4C) [15:59:33:809]: PROPERTY CHANGE: Modifying VersionNT64 property. Its current value is '400'. Its new value: '603'.
+MSI (c) (AC:4C) [15:59:33:867]: PROPERTY CHANGE: Adding ACTION property. Its value is 'INSTALL'.
+MSI (c) (AC:4C) [15:59:33:867]: Doing action: INSTALL
+Action 15:59:33: INSTALL. 
+Action start 15:59:33: INSTALL.
+MSI (c) (AC:4C) [15:59:33:868]: UI Sequence table 'InstallUISequence' is present and populated.
+MSI (c) (AC:4C) [15:59:33:868]: Running UISequence
+MSI (c) (AC:4C) [15:59:33:868]: PROPERTY CHANGE: Adding EXECUTEACTION property. Its value is 'INSTALL'.
+MSI (c) (AC:4C) [15:59:33:868]: Doing action: System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3
+Action 15:59:33: System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3. 
+Action start 15:59:33: System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3.
+MSI (c) (AC:4C) [15:59:33:868]: PROPERTY CHANGE: Adding System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3 property. Its value is 'C:\Windows\system32\'.
+Action ended 15:59:33: System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3. Return value 1.
+MSI (c) (AC:4C) [15:59:33:869]: Doing action: FindRelatedProducts
+Action 15:59:33: FindRelatedProducts. Searching for related applications
+Action start 15:59:33: FindRelatedProducts.
+Action ended 15:59:33: FindRelatedProducts. Return value 1.
+MSI (c) (AC:4C) [15:59:33:869]: Doing action: PrepareDlg
+Action 15:59:33: PrepareDlg. 
+Action start 15:59:33: PrepareDlg.
+Info 2898. For WixUI_Font_Normal textstyle, the system created a 'Tahoma' font, in 0 character set, of 16 pixels height.
+Info 2898. For WixUI_Font_Bigger textstyle, the system created a 'Tahoma' font, in 0 character set, of 24 pixels height.
+Action 15:59:33: PrepareDlg. Dialog created
+Action ended 15:59:33: PrepareDlg. Return value 1.
+MSI (c) (AC:4C) [15:59:33:922]: Doing action: AppSearch
+Action 15:59:33: AppSearch. Searching for installed applications
+Action start 15:59:33: AppSearch.
+AppSearch: Property: WINDOWSBUILDNUM, Signature: WINDOWSBUILDNUM_Search
+MSI (c) (AC:4C) [15:59:33:930]: Note: 1: 2262 2: Signature 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:930]: PROPERTY CHANGE: Adding WINDOWSBUILDNUM property. Its value is '#10'.
+AppSearch: Property: MONGO_MULTIPLE_SKU, Signature: Mongo_Multiple_Sku
+MSI (c) (AC:4C) [15:59:33:935]: Note: 1: 2262 2: Signature 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:935]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\Software\MongoDB\Server\9.0 3: 2 
+AppSearch: Property: POWERSHELLVERSION, Signature: POWERSHELLVERSION
+MSI (c) (AC:4C) [15:59:33:940]: Note: 1: 2262 2: Signature 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:940]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine\PowerShellVersion 3: 2 
+AppSearch: Property: POWERSHELLEXE, Signature: POWERSHELLEXE
+MSI (c) (AC:4C) [15:59:33:945]: Note: 1: 2262 2: Signature 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:945]: PROPERTY CHANGE: Adding POWERSHELLEXE property. Its value is 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'.
+AppSearch: Property: ARM64CHECK.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3, Signature: Arm64_Reg_Check.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3
+MSI (c) (AC:4C) [15:59:33:947]: Note: 1: 2262 2: Signature 3: -2147287038 
+MSI (c) (AC:4C) [15:59:33:948]: PROPERTY CHANGE: Adding ARM64CHECK.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3 property. Its value is 'AMD64'.
+Action ended 15:59:33: AppSearch. Return value 1.
+MSI (c) (AC:4C) [15:59:33:948]: Doing action: LaunchConditions
+Action 15:59:33: LaunchConditions. Evaluating launch conditions
+Action start 15:59:33: LaunchConditions.
+Action ended 15:59:33: LaunchConditions. Return value 1.
+MSI (c) (AC:4C) [15:59:33:954]: Doing action: ValidateProductID
+Action 15:59:33: ValidateProductID. 
+Action start 15:59:33: ValidateProductID.
+Action ended 15:59:33: ValidateProductID. Return value 1.
+MSI (c) (AC:4C) [15:59:33:957]: Doing action: CostInitialize
+Action 15:59:33: CostInitialize. Computing space requirements
+Action start 15:59:33: CostInitialize.
+MSI (c) (AC:4C) [15:59:33:959]: Machine policy value 'MaxPatchCacheSize' is 10
+MSI (c) (AC:4C) [15:59:33:961]: PROPERTY CHANGE: Adding ROOTDRIVE property. Its value is 'C:\'.
+MSI (c) (AC:4C) [15:59:33:961]: PROPERTY CHANGE: Adding CostingComplete property. Its value is '0'.
+Action ended 15:59:33: CostInitialize. Return value 1.
+MSI (c) (AC:4C) [15:59:33:962]: Doing action: FileCost
+Action 15:59:33: FileCost. Computing space requirements
+Action start 15:59:33: FileCost.
+MSI (c) (AC:4C) [15:59:33:965]: Note: 1: 2205 2:  3: MsiAssembly 
+MSI (c) (AC:4C) [15:59:33:965]: Note: 1: 2205 2:  3: Class 
+MSI (c) (AC:4C) [15:59:33:965]: Note: 1: 2205 2:  3: Extension 
+MSI (c) (AC:4C) [15:59:33:965]: Note: 1: 2205 2:  3: TypeLib 
+Action ended 15:59:33: FileCost. Return value 1.
+MSI (c) (AC:4C) [15:59:33:965]: Doing action: CostFinalize
+Action 15:59:33: CostFinalize. Computing space requirements
+Action start 15:59:33: CostFinalize.
+MSI (c) (AC:4C) [15:59:33:968]: PROPERTY CHANGE: Adding OutOfDiskSpace property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:968]: PROPERTY CHANGE: Adding OutOfNoRbDiskSpace property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:968]: PROPERTY CHANGE: Adding PrimaryVolumeSpaceAvailable property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:968]: PROPERTY CHANGE: Adding PrimaryVolumeSpaceRequired property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:968]: PROPERTY CHANGE: Adding PrimaryVolumeSpaceRemaining property. Its value is '0'.
+MSI (c) (AC:4C) [15:59:33:968]: Note: 1: 2205 2:  3: Patch 
+MSI (c) (AC:4C) [15:59:33:968]: Note: 1: 2205 2:  3: Condition 
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding TARGETDIR property. Its value is 'C:\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding MongoDBData property. Its value is 'C:\ProgramData\MongoDB\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding ServerData property. Its value is 'C:\ProgramData\MongoDB\Server\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding VersionData property. Its value is 'C:\ProgramData\MongoDB\Server\9.0\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding MongoDB property. Its value is 'C:\Program Files\MongoDB\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding Server property. Its value is 'C:\Program Files\MongoDB\Server\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding INSTALLLOCATION property. Its value is 'C:\Program Files\MongoDB\Server\9.0\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding MONGO_LOG_PATH property. Its value is 'C:\Program Files\MongoDB\Server\9.0\log\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding MONGO_DATA_PATH property. Its value is 'C:\Program Files\MongoDB\Server\9.0\data\'.
+MSI (c) (AC:4C) [15:59:33:969]: PROPERTY CHANGE: Adding BIN property. Its value is 'C:\Program Files\MongoDB\Server\9.0\bin\'.
+MSI (c) (AC:4C) [15:59:33:969]: Target path resolution complete. Dumping Directory table...
+MSI (c) (AC:4C) [15:59:33:970]: Note: target paths subject to change (via custom actions or browsing)
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: TARGETDIR	, Object: C:\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: WindowsFolder	, Object: C:\Windows\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3	, Object: C:\Windows\system32\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: CommonAppDataFolder	, Object: C:\ProgramData\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: MongoDBData	, Object: C:\ProgramData\MongoDB\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: ServerData	, Object: C:\ProgramData\MongoDB\Server\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: VersionData	, Object: C:\ProgramData\MongoDB\Server\9.0\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: ProgramFiles64Folder	, Object: C:\Program Files\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: MongoDB	, Object: C:\Program Files\MongoDB\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: Server	, Object: C:\Program Files\MongoDB\Server\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: INSTALLLOCATION	, Object: C:\Program Files\MongoDB\Server\9.0\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: MONGO_LOG_PATH	, Object: C:\Program Files\MongoDB\Server\9.0\log\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: MONGO_DATA_PATH	, Object: C:\Program Files\MongoDB\Server\9.0\data\
+MSI (c) (AC:4C) [15:59:33:970]: Dir (target): Key: BIN	, Object: C:\Program Files\MongoDB\Server\9.0\bin\
+MSI (c) (AC:4C) [15:59:33:970]: PROPERTY CHANGE: Adding INSTALLLEVEL property. Its value is '1'.
+MSI (c) (AC:4C) [15:59:33:970]: Note: 1: 2205 2:  3: MsiAssembly 
+MSI (c) (AC:4C) [15:59:33:970]: Note: 1: 2228 2:  3: MsiAssembly 4:  SELECT `MsiAssembly`.`Attributes`, `MsiAssembly`.`File_Application`, `MsiAssembly`.`File_Manifest`,  `Component`.`KeyPath` FROM `MsiAssembly`, `Component` WHERE  `MsiAssembly`.`Component_` = `Component`.`Component` AND `MsiAssembly`.`Component_` = ? 
+MSI (c) (AC:4C) [15:59:33:975]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:976]: Disallowing installation of component: {D227D7DF-D9F8-33AF-B935-4BF2F47F2EA4} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:977]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:978]: Disallowing installation of component: {35B5C1D2-EB5B-3569-83EB-78E34F5C3254} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:978]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:979]: Disallowing installation of component: {61413AE1-024F-4854-B8D8-1D2EF801EC21} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:980]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:980]: Disallowing installation of component: {F8DFE2DF-F4E5-4845-9828-2849C685A91B} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:981]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:982]: Disallowing installation of component: {AD0439C6-DC3D-3A2C-AF38-B22083D8639F} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:984]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:985]: Disallowing installation of component: {6713558D-DE1F-373C-A12D-BAE9004657F9} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:986]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:987]: Disallowing installation of component: {22824972-0C4A-31B4-AEEF-9FC7596F1305} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:988]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:988]: Disallowing installation of component: {2427B123-F132-4F0B-A958-50F7CDFCAA56} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:989]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:990]: Disallowing installation of component: {4AF15CBB-F5C1-4468-A694-C5A03A2238D5} since the same component with higher versioned keyfile exists
+MSI (c) (AC:4C) [15:59:33:991]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:4C) [15:59:33:991]: Disallowing installation of component: {B33258FD-750C-3B42-8BE4-535B48E97DB4} since the same component with higher versioned keyfile exists
+Action ended 15:59:33: CostFinalize. Return value 1.
+MSI (c) (AC:4C) [15:59:33:992]: Doing action: MigrateFeatureStates
+Action 15:59:33: MigrateFeatureStates. Migrating feature states from related applications
+Action start 15:59:33: MigrateFeatureStates.
+Action ended 15:59:33: MigrateFeatureStates. Return value 0.
+MSI (c) (AC:4C) [15:59:33:995]: Skipping action: MaintenanceWelcomeDlg (condition is false)
+MSI (c) (AC:4C) [15:59:33:995]: Skipping action: ResumeDlg (condition is false)
+MSI (c) (AC:4C) [15:59:33:995]: Doing action: WelcomeDlg
+Action 15:59:33: WelcomeDlg. 
+Action start 15:59:33: WelcomeDlg.
+Action 15:59:34: WelcomeDlg. Dialog created
+MSI (c) (AC:64) [15:59:34:038]: Note: 1: 2205 2:  3: _RemoveFilePath 
+MSI (c) (AC:64) [15:59:34:040]: PROPERTY CHANGE: Modifying CostingComplete property. Its current value is '0'. Its new value: '1'.
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: BindImage 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: ProgId 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: PublishComponent 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: SelfReg 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: Extension 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: Font 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: Shortcut 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: Class 
+MSI (c) (AC:64) [15:59:34:040]: Note: 1: 2205 2:  3: TypeLib 
+MSI (c) (AC:64) [15:59:34:041]: Note: 1: 2727 2:  
+Info 2898. For WixUI_Font_Title textstyle, the system created a 'Tahoma' font, in 0 character set, of 18 pixels height.
+Action 15:59:40: LicenseAgreementDlg. Dialog created
+MSI (c) (AC:E0) [15:59:42:425]: PROPERTY CHANGE: Adding LicenseAccepted property. Its value is '1'.
+Action 15:59:44: MongoSetupTypeDlg. Dialog created
+MSI (c) (AC:E0) [15:59:45:867]: PROPERTY CHANGE: Adding WixUI_InstallMode property. Its value is 'InstallComplete'.
+MSI (c) (AC:E0) [15:59:45:867]: PROPERTY CHANGE: Modifying INSTALLLEVEL property. Its current value is '1'. Its new value: '1000'.
+MSI (c) (AC:E0) [15:59:45:868]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:868]: Disallowing installation of component: {D227D7DF-D9F8-33AF-B935-4BF2F47F2EA4} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:869]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:869]: Disallowing installation of component: {35B5C1D2-EB5B-3569-83EB-78E34F5C3254} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:870]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:870]: Disallowing installation of component: {61413AE1-024F-4854-B8D8-1D2EF801EC21} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:871]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:871]: Disallowing installation of component: {F8DFE2DF-F4E5-4845-9828-2849C685A91B} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:872]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:873]: Disallowing installation of component: {AD0439C6-DC3D-3A2C-AF38-B22083D8639F} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:874]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:874]: Disallowing installation of component: {6713558D-DE1F-373C-A12D-BAE9004657F9} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:874]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:875]: Disallowing installation of component: {22824972-0C4A-31B4-AEEF-9FC7596F1305} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:875]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:876]: Disallowing installation of component: {2427B123-F132-4F0B-A958-50F7CDFCAA56} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:876]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:877]: Disallowing installation of component: {4AF15CBB-F5C1-4468-A694-C5A03A2238D5} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:877]: APPCOMPAT: (GetFileInstallState) Altered install mode for shared redist file targeting `C:\Windows\system32\`
+MSI (c) (AC:E0) [15:59:45:877]: Disallowing installation of component: {B33258FD-750C-3B42-8BE4-535B48E97DB4} since the same component with higher versioned keyfile exists
+MSI (c) (AC:E0) [15:59:45:878]: Note: 1: 2727 2:  
+Action 15:59:45: ServiceDlg. Dialog created
+MSI (c) (AC:E0) [15:59:47:291]: PROPERTY CHANGE: Modifying MONGO_SERVICE_ACCOUNT_TYPE property. Its current value is 'ServiceLocalNetwork'. Its new value: 'ServiceCustomAccount'.
+MSI (c) (AC:E0) [15:59:49:263]: Note: 1: 2727 2:  
+MSI (c) (AC:E0) [15:59:49:264]: Doing action: ValidateServiceLogon
+Action 15:59:49: ValidateServiceLogon. 
+Action start 15:59:49: ValidateServiceLogon.
+MSI (c) (AC:88) [15:59:49:266]: Invoking remote custom action. DLL: C:\Users\NOMANA~1\AppData\Local\Temp\MSIAEEC.tmp, Entrypoint: ValidateServiceLogon
+MSI (c) (AC:F4) [15:59:49:268]: Cloaking enabled.
+MSI (c) (AC:F4) [15:59:49:268]: Attempting to enable all disabled privileges before calling Install on Server
+MSI (c) (AC:F4) [15:59:49:268]: Connected to service for CA interface.
+MSI (c) (AC:E0) [15:59:49:386]: Note: 1: 1723 2: ValidateServiceLogon 3: ValidateServiceLogon 4: C:\Users\NOMANA~1\AppData\Local\Temp\MSIAEEC.tmp 
+Error 1723. There is a problem with this Windows Installer package. A DLL required for this install to complete could not be run. Contact your support personnel or package vendor. Action ValidateServiceLogon, entry: ValidateServiceLogon, library: C:\Users\NOMANA~1\AppData\Local\Temp\MSIAEEC.tmp
+MSI (c) (AC:E0) [15:59:52:064]: Product: MongoDB 9.0.8 2008R2Plus SSL (64 bit) -- Error 1723. There is a problem with this Windows Installer package. A DLL required for this install to complete could not be run. Contact your support personnel or package vendor. Action ValidateServiceLogon, entry: ValidateServiceLogon, library: C:\Users\NOMANA~1\AppData\Local\Temp\MSIAEEC.tmp
+
+Action ended 15:59:52: ValidateServiceLogon. Return value 3.
+DEBUG: Error 2896:  Executing action ValidateServiceLogon failed.
+The installer has encountered an unexpected error installing this package. This may indicate a problem with this package. The error code is 2896. The arguments are: ValidateServiceLogon, , 
+Action ended 15:59:52: WelcomeDlg. Return value 3.
+MSI (c) (AC:4C) [15:59:52:067]: Doing action: FatalError
+Action 15:59:52: FatalError. 
+Action start 15:59:52: FatalError.
+Action 15:59:52: FatalError. Dialog created
+Action ended 15:59:53: FatalError. Return value 2.
+Action ended 15:59:53: INSTALL. Return value 3.
+MSI (c) (AC:4C) [15:59:53:815]: Destroying RemoteAPI object.
+MSI (c) (AC:F4) [15:59:53:817]: Custom Action Manager thread ending.
+Property(C): UpgradeCode = {B92AD59F-1532-A83A-954A-4BBE05D65967}
+Property(C): WINDOWSBUILDNUM = #10
+Property(C): POWERSHELLEXE = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Property(C): MONGO_SERVICE_INSTALL = 0
+Property(C): SHOULD_INSTALL_COMPASS = 1
+Property(C): LicenseAccepted = 1
+Property(C): BIN = C:\Program Files\MongoDB\Server\9.0\bin\
+Property(C): MONGO_DATA_PATH = C:\Program Files\MongoDB\Server\9.0\data\
+Property(C): MONGO_LOG_PATH = C:\Program Files\MongoDB\Server\9.0\log\
+Property(C): INSTALLLOCATION = C:\Program Files\MongoDB\Server\9.0\
+Property(C): MONGO_SERVICE_ACCOUNT_TYPE = ServiceCustomAccount
+Property(C): MONGO_SERVICE_ACCOUNT_DOMAIN = .
+Property(C): MONGO_SERVICE_ACCOUNT_NAME = MongoDB
+Property(C): MONGO_SERVICE_NAME = MongoDB
+Property(C): WixUIRMOption = UseRM
+Property(C): ALLUSERS = 1
+Property(C): Server = C:\Program Files\MongoDB\Server\
+Property(C): MongoDB = C:\Program Files\MongoDB\
+Property(C): ProgramFiles64Folder = C:\Program Files\
+Property(C): TARGETDIR = C:\
+Property(C): VersionData = C:\ProgramData\MongoDB\Server\9.0\
+Property(C): ServerData = C:\ProgramData\MongoDB\Server\
+Property(C): MongoDBData = C:\ProgramData\MongoDB\
+Property(C): CommonAppDataFolder = C:\ProgramData\
+Property(C): SourceDir = C:\Users\Noman Ahmed\Downloads\
+Property(C): VersionNT = 603
+Property(C): ARPPRODUCTICON = MongoDBIcon
+Property(C): ARPHELPLINK = http://www.mongodb.org/
+Property(C): ARPURLINFOABOUT = http://www.mongodb.org/
+Property(C): WIXUI_INSTALLDIR = INSTALLLOCATION
+Property(C): Manufacturer = MongoDB Inc.
+Property(C): ProductCode = {2AFC01C9-0547-4085-8148-84D137705ACF}
+Property(C): ProductLanguage = 1033
+Property(C): ProductName = MongoDB 9.0.8 2008R2Plus SSL (64 bit)
+Property(C): ProductVersion = 9.0.8
+Property(C): DefaultUIFont = WixUI_Font_Normal
+Property(C): WixUI_Mode = FeatureTree
+Property(C): ErrorDialog = ErrorDlg
+Property(C): SecureCustomProperties = MONGO_DATA_PATH;MONGO_LOG_PATH;MONGO_SERVICE_ACCOUNT_NAME;MONGO_SERVICE_ACCOUNT_PASSWORD;MONGO_SERVICE_ACCOUNT_TYPE;MONGO_SERVICE_INSTALL;MONGO_SERVICE_NAME;SHOULD_INSTALL_COMPASS;WINDOWSBUILDNUM;WIX_DOWNGRADE_DETECTED;WIX_UPGRADE_DETECTED
+Property(C): MsiHiddenProperties = CreateUser;CreateUserRollback;ExecSecureObjects_64;ExecSecureObjectsRollback_64;MONGO_SERVICE_ACCOUNT_PASSWORD;RemoveUser
+Property(C): System64Folder.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3 = C:\Windows\system32\
+Property(C): ARM64CHECK.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3 = AMD64
+Property(C): DirectoryTable100_amd64.DFEFC2FE_EEE6_424C_841B_D4E66F0C84A3 = DirectoryTable
+Property(C): MsiLogFileLocation = C:\Users\NOMANA~1\AppData\Local\Temp\mongodb-install.log
+Property(C): PackageCode = {B754389C-E722-4D69-83FC-E1C703343B87}
+Property(C): ProductState = -1
+Property(C): PackagecodeChanging = 1
+Property(C): CURRENTDIRECTORY = C:\Users\Noman Ahmed
+Property(C): CLIENTUILEVEL = 0
+Property(C): CLIENTPROCESSID = 32940
+Property(C): MsiSystemRebootPending = 1
+Property(C): VersionDatabase = 405
+Property(C): VersionMsi = 5.00
+Property(C): ACTION = INSTALL
+Property(C): VersionNT64 = 603
+Property(C): WindowsBuild = 9600
+Property(C): ServicePackLevel = 0
+Property(C): ServicePackLevelMinor = 0
+Property(C): MsiNTProductType = 1
+Property(C): MsiNTSuitePersonal = 1
+Property(C): WindowsFolder = C:\Windows\
+Property(C): WindowsVolume = C:\
+Property(C): System64Folder = C:\Windows\system32\
+Property(C): SystemFolder = C:\Windows\SysWOW64\
+Property(C): RemoteAdminTS = 1
+Property(C): TempFolder = C:\Users\NOMANA~1\AppData\Local\Temp\
+Property(C): ProgramFilesFolder = C:\Program Files (x86)\
+Property(C): CommonFilesFolder = C:\Program Files (x86)\Common Files\
+Property(C): CommonFiles64Folder = C:\Program Files\Common Files\
+Property(C): AppDataFolder = C:\Users\Noman Ahmed\AppData\Roaming\
+Property(C): FavoritesFolder = C:\Users\Noman Ahmed\Favorites\
+Property(C): NetHoodFolder = C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Network Shortcuts\
+Property(C): PersonalFolder = C:\Users\Noman Ahmed\OneDrive\Documents\
+Property(C): PrintHoodFolder = C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Printer Shortcuts\
+Property(C): RecentFolder = C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\Recent\
+Property(C): SendToFolder = C:\Users\Noman Ahmed\AppData\Roaming\Microsoft\Windows\SendTo\
+Property(C): TemplateFolder = C:\ProgramData\Microsoft\Windows\Templates\
+Property(C): LocalAppDataFolder = C:\Users\Noman Ahmed\AppData\Local\
+Property(C): MyPicturesFolder = C:\Users\Noman Ahmed\OneDrive\Pictures\
+Property(C): AdminToolsFolder = C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\
+Property(C): StartupFolder = C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\
+Property(C): ProgramMenuFolder = C:\ProgramData\Microsoft\Windows\Start Menu\Programs\
+Property(C): StartMenuFolder = C:\ProgramData\Microsoft\Windows\Start Menu\
+Property(C): DesktopFolder = C:\Users\Public\Desktop\
+Property(C): FontsFolder = C:\Windows\Fonts\
+Property(C): GPTSupport = 1
+Property(C): OLEAdvtSupport = 1
+Property(C): ShellAdvtSupport = 1
+Property(C): MsiAMD64 = 25
+Property(C): Msix64 = 25
+Property(C): Intel = 25
+Property(C): PhysicalMemory = 15637
+Property(C): VirtualMemory = 4106
+Property(C): AdminUser = 1
+Property(C): MsiTrueAdminUser = 1
+Property(C): LogonUser = Noman Ahmed
+Property(C): UserSID = S-1-5-21-1579584047-580535048-645844359-1001
+Property(C): UserLanguageID = 16393
+Property(C): ComputerName = NOMAN-AHMED
+Property(C): SystemLanguageID = 1033
+Property(C): ScreenX = 1920
+Property(C): ScreenY = 1080
+Property(C): CaptionHeight = 29
+Property(C): BorderTop = 1
+Property(C): BorderSide = 1
+Property(C): TextHeight = 20
+Property(C): TextInternalLeading = 4
+Property(C): ColorBits = 32
+Property(C): TTCSupport = 1
+Property(C): Time = 15:59:53
+Property(C): Date = 07-12-2026
+Property(C): MsiNetAssemblySupport = 4.8.10001.0
+Property(C): MsiWin32AssemblySupport = 6.3.26100.9818
+Property(C): RedirectedDllSupport = 2
+Property(C): MsiRunningElevated = 1
+Property(C): Privileged = 1
+Property(C): USERNAME = Noman Ahmed
+Property(C): DATABASE = C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi
+Property(C): OriginalDatabase = C:\Users\Noman Ahmed\Downloads\mongodb-windows-x86_64-9.0.8-signed.msi
+Property(C): SOURCEDIR = C:\Users\Noman Ahmed\Downloads\
+Property(C): VersionHandler = 5.00
+Property(C): UILevel = 5
+Property(C): EXECUTEACTION = INSTALL
+Property(C): ROOTDRIVE = C:\
+Property(C): CostingComplete = 1
+Property(C): OutOfDiskSpace = 0
+Property(C): OutOfNoRbDiskSpace = 0
+Property(C): PrimaryVolumeSpaceAvailable = 0
+Property(C): PrimaryVolumeSpaceRequired = 0
+Property(C): PrimaryVolumeSpaceRemaining = 0
+Property(C): INSTALLLEVEL = 1000
+Property(C): WixUI_InstallMode = InstallComplete
+=== Logging stopped: 07-12-2026  15:59:53 ===
+MSI (c) (AC:4C) [15:59:53:839]: Windows Installer installed the product. Product Name: MongoDB 9.0.8 2008R2Plus SSL (64 bit). Product Version: 9.0.8. Product Language: 1033. Manufacturer: MongoDB Inc.. Installation success or error status: 1603.
+
+MSI (c) (AC:4C) [15:59:53:841]: Grabbed execution mutex.
+MSI (c) (AC:4C) [15:59:53:841]: Cleaning up uninstalled install packages, if any exist
+MSI (c) (AC:4C) [15:59:53:844]: MainEngineThread is returning 1603
+=== Verbose logging stopped: 07-12-2026  15:59:53 ===
+
