@@ -4,6 +4,19 @@ const jwt = require("jsonwebtoken")
 const tokenBlacklistModel = require("../models/blacklist.model")
 
 /**
+ * Builds cookie options so cross-site HTTPS requests (e.g. Vercel -> Render)
+ * accept auth cookies while local HTTP development continues working.
+ */
+function getCookieOptions(req) {
+    const isHttps = req.secure || req.headers["x-forwarded-proto"] === "https" || process.env.NODE_ENV === "production"
+    return {
+        httpOnly: true,
+        secure: isHttps,
+        sameSite: isHttps ? "none" : "lax",
+    }
+}
+
+/**
  * @name registerUserController
  * @description register a new user, expects username, email and password in the request body
  * @access Public
@@ -42,7 +55,7 @@ async function registerUserController(req, res) {
         { expiresIn: "1d" }
     )
 
-    res.cookie("token", token)
+    res.cookie("token", token, getCookieOptions(req))
 
 
     res.status(201).json({
@@ -88,7 +101,7 @@ async function loginUserController(req, res) {
         { expiresIn: "1d" }
     )
 
-    res.cookie("token", token)
+    res.cookie("token", token, getCookieOptions(req))
     res.status(200).json({
         message: "User loggedIn successfully.",
         user: {
@@ -112,7 +125,7 @@ async function logoutUserController(req, res) {
         await tokenBlacklistModel.create({ token })
     }
 
-    res.clearCookie("token")
+    res.clearCookie("token", getCookieOptions(req))
 
     res.status(200).json({
         message: "User logged out successfully"
